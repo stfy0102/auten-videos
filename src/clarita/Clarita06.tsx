@@ -36,17 +36,35 @@ const FRASES: { texto: string; x: number; y: number }[] = [
   { texto: "encantam e permanecem.", x: 50, y: 57 },
 ];
 
-// fotos: destino na pilha (deslocamento do centro, px), giro final e de onde vêm (direção, em unidades de tela)
-const FOTOS: { src: string; w: number; h: number; dx: number; dy: number; giro: number; de: [number, number]; pb?: boolean }[] = [
-  { src: "i09.jpg", w: 470, h: 600, dx: -200, dy: 40, giro: -7, de: [-1.3, -0.2] },
-  { src: "i11.jpg", w: 430, h: 540, dx: 150, dy: -330, giro: 9, de: [1.1, -1.0] },
-  { src: "i04.jpg", w: 400, h: 520, dx: -120, dy: -380, giro: -4, de: [-0.6, -1.2], pb: true },
-  { src: "i01.jpg", w: 460, h: 590, dx: 60, dy: -40, giro: 5, de: [0.2, 1.3] },
-  { src: "i14.jpg", w: 400, h: 500, dx: 270, dy: 150, giro: 11, de: [1.3, 0.5] },
-  { src: "i02.jpg", w: 400, h: 520, dx: -230, dy: 400, giro: -9, de: [-1.2, 1.0], pb: true },
-  { src: "i12.jpg", w: 430, h: 550, dx: 170, dy: 420, giro: 6, de: [0.9, 1.3] },
-  { src: "i08.jpg", w: 400, h: 530, dx: -40, dy: 150, giro: -3, de: [-0.3, 1.4] },
+// fotos: todas se movem JUNTAS, em degraus (como na referência): cada uma tem uma direção (graus) e
+// um raio final na pilha; a cada degrau todas chegam mais perto do centro ao mesmo tempo.
+const FOTOS: { src: string; w: number; h: number; ang: number; r: number; giro: number; pb?: boolean }[] = [
+  { src: "i09.jpg", w: 520, h: 660, ang: 188, r: 190, giro: -7 },
+  { src: "i04.jpg", w: 440, h: 570, ang: 250, r: 330, giro: -5, pb: true },
+  { src: "i11.jpg", w: 470, h: 590, ang: 300, r: 330, giro: 9 },
+  { src: "i14.jpg", w: 440, h: 550, ang: 8, r: 250, giro: 11 },
+  { src: "i12.jpg", w: 470, h: 600, ang: 58, r: 400, giro: 6 },
+  { src: "i02.jpg", w: 440, h: 570, ang: 122, r: 400, giro: -9, pb: true },
+  { src: "i01.jpg", w: 500, h: 640, ang: 330, r: 60, giro: 4 },
+  { src: "i08.jpg", w: 440, h: 580, ang: 95, r: 130, giro: -3 },
 ];
+// degraus: [segundo, distância extra do centro em px]. Entre um degrau e outro a troca leva 3 quadros.
+const DEGRAUS: [number, number][] = [
+  [6.0, 1700], [6.2, 800], [6.8, 520], [7.32, 270], [7.84, 90], [8.4, 0],
+  [10.8, 90], [11.36, 270], [11.88, 520], [12.4, 800], [12.9, 1700],
+];
+const TROCA = 3;
+const extraEm = (frame: number) => {
+  let v = DEGRAUS[0][1];
+  for (let i = 1; i < DEGRAUS.length; i++) {
+    const ini = f(DEGRAUS[i][0]);
+    if (frame < ini) break;
+    const k = Math.min(1, (frame - ini) / TROCA);
+    const e = k * k * (3 - 2 * k);
+    v = DEGRAUS[i - 1][1] + (DEGRAUS[i][1] - DEGRAUS[i - 1][1]) * e;
+  }
+  return v;
+};
 
 const Linhas: React.FC<{ altura: number }> = ({ altura }) => {
   const frame = useCurrentFrame();
@@ -77,11 +95,12 @@ export const Clarita06: React.FC<{ altura: number }> = ({ altura }) => {
   const aberturaOp = interpolate(frame, [f(T.somem), f(T.somem + 0.2)], [1, 0], cl);
 
   // --- fotos
-  const pilhaZoom = interpolate(frame, [f(T.pilha), f(T.saem)], [1, 0.94], cl);
-  const textoCoberto = frame > f(T.pilha - 0.3);
+  const extra = extraEm(frame);
+  const ky = altura / 1920;
+  const textoCoberto = frame >= f(8.4);
 
   // --- fecho
-  const simboloFinal = frame > f(T.pilha - 0.3);
+  const simboloFinal = frame >= f(8.4);
   const arrobaOp = interpolate(frame, [f(T.arroba), f(T.arroba + 0.4)], [0, 1], cl);
 
   return (
@@ -122,23 +141,24 @@ export const Clarita06: React.FC<{ altura: number }> = ({ altura }) => {
         </>
       ) : null}
 
-      {/* fotos voando para a pilha e depois saindo */}
-      <AbsoluteFill style={{ transform: `scale(${pilhaZoom})` }}>
-        {FOTOS.map((p, i) => {
-          const entra = spring({ frame: frame - f(T.fotos + i * 0.27), fps, config: { damping: 17, mass: 0.9, stiffness: 90 } });
-          const sai = interpolate(frame, [f(T.saem + i * 0.12), f(T.saem + i * 0.12 + 1.0)], [0, 1], { ...cl, easing: (x) => x * x });
-          const k = entra * (1 - sai); // 0 = fora da tela · 1 = na pilha
-          if (k <= 0.001) return null;
-          const fx = p.de[0] * W * 1.0, fy = p.de[1] * altura * 0.9;
-          const x = W / 2 + p.dx + (1 - k) * fx - p.w / 2;
-          const y = cy + p.dy * (altura / 1920 * 0.25 + 0.75) + (1 - k) * fy - p.h / 2;
-          return (
-            <div key={i} style={{ position: "absolute", left: x, top: y, width: p.w, height: p.h, transform: `rotate(${p.giro + (1 - k) * (i % 2 ? 22 : -22)}deg)`, overflow: "hidden", background: "#ddd" }}>
-              <Img src={a(p.src)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: p.pb ? "grayscale(1)" : undefined }} />
-            </div>
-          );
-        })}
-      </AbsoluteFill>
+      {/* fotos: chegam e saem em degraus, todas ao mesmo tempo */}
+      {extra < 1690 ? (
+        <AbsoluteFill>
+          {FOTOS.map((p, i) => {
+            const rad = (p.ang * Math.PI) / 180;
+            const longe = Math.min(1.6, extra / 800); // 0 na pilha · 1 espiando na borda
+            const ex = extra * (0.92 + (i % 3) * 0.08);
+            const esc = 1 + longe * 0.3; // maiores quando estão longe, como na referência
+            const x = W / 2 + Math.cos(rad) * (p.r * 0.62 + ex * 0.95) - p.w / 2;
+            const y = cy + Math.sin(rad) * (p.r * (0.62 + 0.38 * ky) + ex * 1.3 * ky) - p.h / 2;
+            return (
+              <div key={i} style={{ position: "absolute", left: x, top: y, width: p.w, height: p.h, transform: `rotate(${p.giro + longe * (i % 2 ? 14 : -14)}deg) scale(${esc * (0.8 + 0.2 * ky)})`, overflow: "hidden", background: "#ddd" }}>
+                <Img src={a(p.src)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: p.pb ? "grayscale(1)" : undefined }} />
+              </div>
+            );
+          })}
+        </AbsoluteFill>
+      ) : null}
     </AbsoluteFill>
   );
 };
