@@ -14,6 +14,6 @@ const composition = await selectComposition({ serveUrl, id: comp, browserExecuta
 for (const s of segs) {
   const frame = Math.round(Number(s) * composition.fps);
   const out = path.join(saida, `q-${String(s).replace(".", "_")}.png`);
-  await renderStill({ composition, serveUrl, output: out, frame, scale: 0.5, browserExecutable, chromiumOptions });
+  await renderStill({ composition, serveUrl, output: out, frame, scale: Number(process.env.ESCALA ?? 0.5), browserExecutable, chromiumOptions });
   console.log(out);
 }
