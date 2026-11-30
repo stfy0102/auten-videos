@@ -62,23 +62,16 @@ const CorteView: React.FC<{ c: Corte }> = ({ c }) => {
   return c.foto ? <Img src={a(c.src)} style={st} /> : <OffthreadVideo src={a(c.src)} trimBefore={f(c.de ?? 0)} volume={0} style={st} />;
 };
 
-/** ilhós de metal */
-const Ilhos: React.FC = () => (
-  <div style={{ position: "absolute", left: 892, top: 384, width: 100, height: 100, borderRadius: "50%", background: "conic-gradient(from 210deg, #8c8a86, #f4f2ee 18%, #9a9894 38%, #e6e3de 58%, #7d7b78 80%, #8c8a86)", boxShadow: "0 5px 9px -2px rgba(60,50,40,.45)" }}>
-    <div style={{ position: "absolute", inset: 24, borderRadius: "50%", background: "#DAD3C4", boxShadow: "inset 0 4px 7px rgba(50,40,30,.55)" }} />
-  </div>
-);
-
 export const Clarita04: React.FC = () => {
   const frame = useCurrentFrame();
   const respira = 1 + Math.sin(frame / 22) * 0.012; // o símbolo "respira" de leve
   return (
     <AbsoluteFill style={{ background: CREME }}>
-      <Img src={GRAO} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, mixBlendMode: "soft-light", opacity: 0.6 }} />
+      <Img src={a("linho.png")} style={{ position: "absolute", left: 0, top: 0, width: W, height: H, mixBlendMode: "soft-light", opacity: 0.38 }} />
       {/* manchas suaves do papel */}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 25% 20%, rgba(255,255,255,.35), rgba(255,255,255,0) 55%), radial-gradient(ellipse at 80% 85%, rgba(120,100,70,.10), rgba(120,100,70,0) 60%)" }} />
       {/* sombra interna do recorte + vídeos dentro do selo */}
-      <div style={{ position: "absolute", left: SELO.x, top: SELO.y, width: SELO.w, height: SELO.h, filter: "drop-shadow(0 3px 5px rgba(60,45,30,.35))" }}>
+      <div style={{ position: "absolute", left: SELO.x, top: SELO.y, width: SELO.w, height: SELO.h }}>
         <div style={{ position: "absolute", inset: 0, clipPath: `path('${seloPath}')`, background: "#222" }}>
           {CORTES.map((c, i) => (
             <Sequence key={i} from={i * CORTE} durationInFrames={CORTE}>
@@ -92,13 +85,12 @@ export const Clarita04: React.FC = () => {
       {/* símbolo da marca em creme, por cima do selo */}
       <div
         style={{
-          position: "absolute", left: SELO.x + SELO.w / 2 - 220, top: SELO.y + SELO.h / 2 - 309, width: 440, height: 617,
-          transform: `scale(${respira})`, filter: "drop-shadow(0 0 2px rgba(30,15,25,.55)) drop-shadow(0 4px 12px rgba(30,15,25,.55))",
+          position: "absolute", left: SELO.x + SELO.w / 2 - 150, top: SELO.y + SELO.h / 2 - 210, width: 300, height: 420,
+          transform: `scale(${respira})`,
         }}
       >
         <div style={{ position: "absolute", inset: 0, background: "#F3EEE2", WebkitMaskImage: `url(${a("simbolo.svg")})`, maskImage: `url(${a("simbolo.svg")})`, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center", maskPosition: "center" }} />
       </div>
-      <Ilhos />
     </AbsoluteFill>
   );
 };
