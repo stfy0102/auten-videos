@@ -87,12 +87,11 @@ const POPS = Object.values(T);
 const DUR = 8.5;
 
 export const Clarita03: React.FC = () => {
-  const frame = useCurrentFrame();
-  const z = interpolate(frame, [f(5), f(DUR)], [1, 1.04], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const z = 0.84; // a colagem ocupa menos da página: mais margem em volta
   return (
     <AbsoluteFill style={{ background: C.fundo }}>
       <Grao forca={0.6} />
-      <AbsoluteFill style={{ transform: `scale(${z})` }}>
+      <AbsoluteFill style={{ transform: `translateY(-10px) scale(${z})` }}>
         {/* papel oliva, em cima à direita */}
         <Folha x={514} y={56} w={482} h={330} giro={0.6} em={T.oliva} tipo="papel" cor={C.oliva} />
         {/* foto 1, alta, no centro */}
