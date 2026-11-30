@@ -133,7 +133,7 @@ export const Clarita06: React.FC<{ altura: number }> = ({ altura }) => {
           const x = W / 2 + p.dx + (1 - k) * fx - p.w / 2;
           const y = cy + p.dy * (altura / 1920 * 0.25 + 0.75) + (1 - k) * fy - p.h / 2;
           return (
-            <div key={i} style={{ position: "absolute", left: x, top: y, width: p.w, height: p.h, transform: `rotate(${p.giro + (1 - k) * (i % 2 ? 22 : -22)}deg)`, boxShadow: "0 16px 30px -12px rgba(50,25,48,.45)", overflow: "hidden", background: "#ddd" }}>
+            <div key={i} style={{ position: "absolute", left: x, top: y, width: p.w, height: p.h, transform: `rotate(${p.giro + (1 - k) * (i % 2 ? 22 : -22)}deg)`, overflow: "hidden", background: "#ddd" }}>
               <Img src={a(p.src)} style={{ width: "100%", height: "100%", objectFit: "cover", filter: p.pb ? "grayscale(1)" : undefined }} />
             </div>
           );
