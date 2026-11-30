@@ -1,6 +1,6 @@
 // Post 05 · Clarita Atelier · "fio a fio" (arquivo botânico em papel):
 // folhas de papel de algodão entram uma a uma e se sobrepõem, as flores (recortadas das estampas
-// da marca) pousam em cima e, no fim, "fio a fio" e a data aparecem escritos à tinta.
+// da marca) pousam em cima e, no fim, "fio a fio" aparece escrito à tinta.
 import React from "react";
 import { AbsoluteFill, Composition, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/fonts";
@@ -23,8 +23,7 @@ const FUNDO = "#EEEAE3";
 const ENTRADA = 2.4; // quanto cada folha leva para deslizar e assentar
 const T_FLORES = 8.0;
 const T_TITULO = 11.2;
-const T_DATA = 13.0;
-const DUR = 16;
+const DUR = 14.5;
 
 type Folha = {
   id: string; x: number; y: number; w: number; h: number; rot: number; cor: string;
@@ -72,7 +71,8 @@ const FolhaView: React.FC<{ fo: Folha; children?: React.ReactNode }> = ({ fo, ch
       }}
     >
       {/* fibra do papel */}
-      <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${a("papel.png")})`, backgroundPosition: `${fo.tex[0]}px ${fo.tex[1]}px`, mixBlendMode: "soft-light", opacity: 0.55 }} />
+      <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${a("papel.png")})`, backgroundPosition: `${fo.tex[0]}px ${fo.tex[1]}px`, mixBlendMode: "soft-light", opacity: 1 }} />
+      <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${a("papel.png")})`, backgroundPosition: `${fo.tex[1]}px ${fo.tex[0]}px`, mixBlendMode: "multiply", opacity: 0.16 }} />
       {/* borda: fio de luz em cima e à esquerda, fio de sombra embaixo e à direita */}
       <div style={{ position: "absolute", inset: 0, boxShadow: "inset 1px 1px 0 rgba(255,255,255,.75), inset -1px -1px 0 rgba(120,100,84,.10)" }} />
       {children}
@@ -137,7 +137,6 @@ export const Clarita05: React.FC = () => {
       </Flor>
     ),
     amarela: <Flor src="flor-amarela.png" t={T_FLORES + 2.25} x={72} y={76} w={206} rot={118} />,
-    data: <Escrito t={T_DATA} dur={1.5} style={{ left: 30, top: 128, fontSize: 45, transform: "rotate(-3deg)" }}>30/11/26</Escrito>,
     texto: (
       <>
         <Escrito t={T_TITULO} dur={1.5} style={{ left: 50, top: 34, fontSize: 92, transform: "rotate(-4deg)" }}>fio a fio</Escrito>
@@ -154,10 +153,12 @@ export const Clarita05: React.FC = () => {
   };
   return (
     <AbsoluteFill style={{ background: FUNDO }}>
-      <AbsoluteFill style={{ backgroundImage: `url(${a("papel.png")})`, mixBlendMode: "soft-light", opacity: 0.5 }} />
+      <AbsoluteFill style={{ backgroundImage: `url(${a("papel.png")})`, mixBlendMode: "soft-light", opacity: 1 }} />
       {FOLHAS.map((fo) => (
         <FolhaView key={fo.id} fo={fo}>{conteudo[fo.id]}</FolhaView>
       ))}
+      {/* grão por cima de tudo, para flores e tinta parecerem impressas no papel */}
+      <AbsoluteFill style={{ backgroundImage: `url(${a("papel.png")})`, backgroundPosition: "-170px -210px", mixBlendMode: "soft-light", opacity: 0.35, pointerEvents: "none" }} />
       {/* luz natural suave vinda do alto à esquerda */}
       <AbsoluteFill style={{ background: "linear-gradient(135deg, rgba(255,252,244,.20) 0%, rgba(255,252,244,0) 45%, rgba(92,70,58,.07) 100%)", pointerEvents: "none" }} />
     </AbsoluteFill>
