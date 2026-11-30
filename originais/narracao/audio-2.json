@@ -1,0 +1,639 @@
+[
+ {
+  "inicio": 1.4200000000000048,
+  "fim": 8.72,
+  "texto": "E o símbolo foi o que eu mais amei. Olha só, eu peguei as curvas da própria letra e montei uma gotinha.",
+  "palavras": [
+   {
+    "inicio": 1.4200000000000048,
+    "fim": 1.98,
+    "palavra": "E",
+    "prob": 0.3
+   },
+   {
+    "inicio": 1.98,
+    "fim": 2.08,
+    "palavra": "o",
+    "prob": 0.91
+   },
+   {
+    "inicio": 2.08,
+    "fim": 2.66,
+    "palavra": "símbolo",
+    "prob": 0.98
+   },
+   {
+    "inicio": 2.66,
+    "fim": 2.82,
+    "palavra": "foi",
+    "prob": 0.92
+   },
+   {
+    "inicio": 2.82,
+    "fim": 2.88,
+    "palavra": "o",
+    "prob": 0.99
+   },
+   {
+    "inicio": 2.88,
+    "fim": 3.02,
+    "palavra": "que",
+    "prob": 0.99
+   },
+   {
+    "inicio": 3.02,
+    "fim": 3.1,
+    "palavra": "eu",
+    "prob": 0.96
+   },
+   {
+    "inicio": 3.1,
+    "fim": 3.56,
+    "palavra": "mais",
+    "prob": 0.98
+   },
+   {
+    "inicio": 3.56,
+    "fim": 3.96,
+    "palavra": "amei.",
+    "prob": 1.0
+   },
+   {
+    "inicio": 4.22,
+    "fim": 4.4,
+    "palavra": "Olha",
+    "prob": 0.95
+   },
+   {
+    "inicio": 4.4,
+    "fim": 4.66,
+    "palavra": "só,",
+    "prob": 0.96
+   },
+   {
+    "inicio": 5.04,
+    "fim": 5.28,
+    "palavra": "eu",
+    "prob": 0.94
+   },
+   {
+    "inicio": 5.28,
+    "fim": 5.58,
+    "palavra": "peguei",
+    "prob": 1.0
+   },
+   {
+    "inicio": 5.58,
+    "fim": 5.74,
+    "palavra": "as",
+    "prob": 0.99
+   },
+   {
+    "inicio": 5.74,
+    "fim": 6.2,
+    "palavra": "curvas",
+    "prob": 0.98
+   },
+   {
+    "inicio": 6.2,
+    "fim": 6.38,
+    "palavra": "da",
+    "prob": 0.99
+   },
+   {
+    "inicio": 6.38,
+    "fim": 6.72,
+    "palavra": "própria",
+    "prob": 1.0
+   },
+   {
+    "inicio": 6.72,
+    "fim": 7.26,
+    "palavra": "letra",
+    "prob": 0.96
+   },
+   {
+    "inicio": 7.26,
+    "fim": 7.66,
+    "palavra": "e",
+    "prob": 0.87
+   },
+   {
+    "inicio": 7.66,
+    "fim": 7.98,
+    "palavra": "montei",
+    "prob": 0.86
+   },
+   {
+    "inicio": 7.98,
+    "fim": 8.16,
+    "palavra": "uma",
+    "prob": 0.99
+   },
+   {
+    "inicio": 8.16,
+    "fim": 8.72,
+    "palavra": "gotinha.",
+    "prob": 0.96
+   }
+  ]
+ },
+ {
+  "inicio": 9.08,
+  "fim": 13.08,
+  "texto": "Ela é meio abstrata de propósito. Parece até uma letrinha coreana, né?",
+  "palavras": [
+   {
+    "inicio": 9.08,
+    "fim": 9.32,
+    "palavra": "Ela",
+    "prob": 0.97
+   },
+   {
+    "inicio": 9.32,
+    "fim": 9.44,
+    "palavra": "é",
+    "prob": 0.98
+   },
+   {
+    "inicio": 9.44,
+    "fim": 9.54,
+    "palavra": "meio",
+    "prob": 0.99
+   },
+   {
+    "inicio": 9.54,
+    "fim": 10.12,
+    "palavra": "abstrata",
+    "prob": 0.93
+   },
+   {
+    "inicio": 10.12,
+    "fim": 10.3,
+    "palavra": "de",
+    "prob": 0.88
+   },
+   {
+    "inicio": 10.3,
+    "fim": 11.04,
+    "palavra": "propósito.",
+    "prob": 0.93
+   },
+   {
+    "inicio": 11.2,
+    "fim": 11.46,
+    "palavra": "Parece",
+    "prob": 0.98
+   },
+   {
+    "inicio": 11.46,
+    "fim": 11.76,
+    "palavra": "até",
+    "prob": 0.98
+   },
+   {
+    "inicio": 11.76,
+    "fim": 11.92,
+    "palavra": "uma",
+    "prob": 0.98
+   },
+   {
+    "inicio": 11.92,
+    "fim": 12.26,
+    "palavra": "letrinha",
+    "prob": 0.91
+   },
+   {
+    "inicio": 12.26,
+    "fim": 12.84,
+    "palavra": "coreana,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 12.94,
+    "fim": 13.08,
+    "palavra": "né?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "inicio": 13.48,
+  "fim": 20.3,
+  "texto": "E é uma gota porque no skincare coreano, a textura é tudo. Aquele creminho que trata, a pele brilhando.",
+  "palavras": [
+   {
+    "inicio": 13.48,
+    "fim": 13.6,
+    "palavra": "E",
+    "prob": 0.91
+   },
+   {
+    "inicio": 13.6,
+    "fim": 13.68,
+    "palavra": "é",
+    "prob": 0.96
+   },
+   {
+    "inicio": 13.68,
+    "fim": 13.8,
+    "palavra": "uma",
+    "prob": 1.0
+   },
+   {
+    "inicio": 13.8,
+    "fim": 14.26,
+    "palavra": "gota",
+    "prob": 0.99
+   },
+   {
+    "inicio": 14.26,
+    "fim": 14.54,
+    "palavra": "porque",
+    "prob": 0.65
+   },
+   {
+    "inicio": 14.54,
+    "fim": 14.68,
+    "palavra": "no",
+    "prob": 0.94
+   },
+   {
+    "inicio": 14.68,
+    "fim": 14.92,
+    "palavra": "skincare",
+    "prob": 0.71
+   },
+   {
+    "inicio": 14.92,
+    "fim": 15.68,
+    "palavra": "coreano,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 15.84,
+    "fim": 15.86,
+    "palavra": "a",
+    "prob": 0.99
+   },
+   {
+    "inicio": 15.86,
+    "fim": 16.34,
+    "palavra": "textura",
+    "prob": 0.99
+   },
+   {
+    "inicio": 16.34,
+    "fim": 16.64,
+    "palavra": "é",
+    "prob": 0.99
+   },
+   {
+    "inicio": 16.64,
+    "fim": 17.1,
+    "palavra": "tudo.",
+    "prob": 0.96
+   },
+   {
+    "inicio": 17.54,
+    "fim": 17.82,
+    "palavra": "Aquele",
+    "prob": 0.98
+   },
+   {
+    "inicio": 17.82,
+    "fim": 18.24,
+    "palavra": "creminho",
+    "prob": 0.91
+   },
+   {
+    "inicio": 18.24,
+    "fim": 18.4,
+    "palavra": "que",
+    "prob": 0.99
+   },
+   {
+    "inicio": 18.4,
+    "fim": 18.8,
+    "palavra": "trata,",
+    "prob": 0.26
+   },
+   {
+    "inicio": 19.24,
+    "fim": 19.34,
+    "palavra": "a",
+    "prob": 0.98
+   },
+   {
+    "inicio": 19.34,
+    "fim": 19.54,
+    "palavra": "pele",
+    "prob": 0.94
+   },
+   {
+    "inicio": 19.54,
+    "fim": 20.3,
+    "palavra": "brilhando.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 20.7,
+  "fim": 22.78,
+  "texto": "Mesma marca, outro universo, né?",
+  "palavras": [
+   {
+    "inicio": 20.7,
+    "fim": 21.06,
+    "palavra": "Mesma",
+    "prob": 0.94
+   },
+   {
+    "inicio": 21.06,
+    "fim": 21.48,
+    "palavra": "marca,",
+    "prob": 1.0
+   },
+   {
+    "inicio": 21.76,
+    "fim": 22.02,
+    "palavra": "outro",
+    "prob": 0.98
+   },
+   {
+    "inicio": 22.02,
+    "fim": 22.46,
+    "palavra": "universo,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 22.66,
+    "fim": 22.78,
+    "palavra": "né?",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "inicio": 23.12,
+  "fim": 28.22,
+  "texto": "É isso que a identidade faz. Ela muda totalmente o jeito que a marca conversa com as pessoas.",
+  "palavras": [
+   {
+    "inicio": 23.12,
+    "fim": 23.28,
+    "palavra": "É",
+    "prob": 0.97
+   },
+   {
+    "inicio": 23.28,
+    "fim": 23.56,
+    "palavra": "isso",
+    "prob": 1.0
+   },
+   {
+    "inicio": 23.56,
+    "fim": 23.72,
+    "palavra": "que",
+    "prob": 0.95
+   },
+   {
+    "inicio": 23.72,
+    "fim": 23.78,
+    "palavra": "a",
+    "prob": 0.99
+   },
+   {
+    "inicio": 23.78,
+    "fim": 24.18,
+    "palavra": "identidade",
+    "prob": 0.94
+   },
+   {
+    "inicio": 24.18,
+    "fim": 24.54,
+    "palavra": "faz.",
+    "prob": 1.0
+   },
+   {
+    "inicio": 24.94,
+    "fim": 25.12,
+    "palavra": "Ela",
+    "prob": 0.99
+   },
+   {
+    "inicio": 25.12,
+    "fim": 25.42,
+    "palavra": "muda",
+    "prob": 1.0
+   },
+   {
+    "inicio": 25.42,
+    "fim": 26.1,
+    "palavra": "totalmente",
+    "prob": 1.0
+   },
+   {
+    "inicio": 26.1,
+    "fim": 26.36,
+    "palavra": "o",
+    "prob": 0.99
+   },
+   {
+    "inicio": 26.36,
+    "fim": 26.48,
+    "palavra": "jeito",
+    "prob": 1.0
+   },
+   {
+    "inicio": 26.48,
+    "fim": 26.68,
+    "palavra": "que",
+    "prob": 0.99
+   },
+   {
+    "inicio": 26.68,
+    "fim": 26.78,
+    "palavra": "a",
+    "prob": 0.99
+   },
+   {
+    "inicio": 26.78,
+    "fim": 26.98,
+    "palavra": "marca",
+    "prob": 1.0
+   },
+   {
+    "inicio": 26.98,
+    "fim": 27.64,
+    "palavra": "conversa",
+    "prob": 0.99
+   },
+   {
+    "inicio": 27.64,
+    "fim": 27.78,
+    "palavra": "com",
+    "prob": 0.98
+   },
+   {
+    "inicio": 27.78,
+    "fim": 27.82,
+    "palavra": "as",
+    "prob": 0.98
+   },
+   {
+    "inicio": 27.82,
+    "fim": 28.22,
+    "palavra": "pessoas.",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 28.22,
+  "fim": 32.6,
+  "texto": "Me conta aqui nos comentários se você compraria e qual o mar que eu faço agora.",
+  "palavras": [
+   {
+    "inicio": 28.22,
+    "fim": 28.78,
+    "palavra": "Me",
+    "prob": 0.61
+   },
+   {
+    "inicio": 28.78,
+    "fim": 29.0,
+    "palavra": "conta",
+    "prob": 0.99
+   },
+   {
+    "inicio": 29.0,
+    "fim": 29.18,
+    "palavra": "aqui",
+    "prob": 0.96
+   },
+   {
+    "inicio": 29.18,
+    "fim": 29.26,
+    "palavra": "nos",
+    "prob": 0.99
+   },
+   {
+    "inicio": 29.26,
+    "fim": 29.8,
+    "palavra": "comentários",
+    "prob": 1.0
+   },
+   {
+    "inicio": 29.8,
+    "fim": 30.0,
+    "palavra": "se",
+    "prob": 0.98
+   },
+   {
+    "inicio": 30.0,
+    "fim": 30.2,
+    "palavra": "você",
+    "prob": 0.98
+   },
+   {
+    "inicio": 30.2,
+    "fim": 30.94,
+    "palavra": "compraria",
+    "prob": 0.97
+   },
+   {
+    "inicio": 30.94,
+    "fim": 31.24,
+    "palavra": "e",
+    "prob": 0.43
+   },
+   {
+    "inicio": 31.24,
+    "fim": 31.54,
+    "palavra": "qual",
+    "prob": 0.99
+   },
+   {
+    "inicio": 31.54,
+    "fim": 31.68,
+    "palavra": "o",
+    "prob": 0.63
+   },
+   {
+    "inicio": 31.68,
+    "fim": 31.82,
+    "palavra": "mar",
+    "prob": 0.9
+   },
+   {
+    "inicio": 31.82,
+    "fim": 31.96,
+    "palavra": "que",
+    "prob": 0.93
+   },
+   {
+    "inicio": 31.96,
+    "fim": 32.04,
+    "palavra": "eu",
+    "prob": 0.94
+   },
+   {
+    "inicio": 32.04,
+    "fim": 32.2,
+    "palavra": "faço",
+    "prob": 0.99
+   },
+   {
+    "inicio": 32.2,
+    "fim": 32.6,
+    "palavra": "agora.",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 32.98,
+  "fim": 34.66,
+  "texto": "E agora fica com o resultado.",
+  "palavras": [
+   {
+    "inicio": 32.98,
+    "fim": 33.04,
+    "palavra": "E",
+    "prob": 0.93
+   },
+   {
+    "inicio": 33.04,
+    "fim": 33.46,
+    "palavra": "agora",
+    "prob": 0.98
+   },
+   {
+    "inicio": 33.46,
+    "fim": 34.0,
+    "palavra": "fica",
+    "prob": 0.77
+   },
+   {
+    "inicio": 34.0,
+    "fim": 34.24,
+    "palavra": "com",
+    "prob": 0.99
+   },
+   {
+    "inicio": 34.24,
+    "fim": 34.28,
+    "palavra": "o",
+    "prob": 0.61
+   },
+   {
+    "inicio": 34.28,
+    "fim": 34.66,
+    "palavra": "resultado.",
+    "prob": 1.0
+   }
+  ]
+ }
+]

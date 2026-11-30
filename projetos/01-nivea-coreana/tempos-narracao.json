@@ -1,0 +1,1592 @@
+[
+ {
+  "inicio": 0.0,
+  "fim": 3.62,
+  "texto": "Gente, ontem eu tava rolando o Pinterest procurando inspiração de embalagem",
+  "palavras": [
+   {
+    "inicio": 0.0,
+    "fim": 0.32,
+    "palavra": "Gente,",
+    "prob": 0.05
+   },
+   {
+    "inicio": 0.54,
+    "fim": 0.8,
+    "palavra": "ontem",
+    "prob": 1.0
+   },
+   {
+    "inicio": 0.8,
+    "fim": 0.88,
+    "palavra": "eu",
+    "prob": 0.98
+   },
+   {
+    "inicio": 0.88,
+    "fim": 1.04,
+    "palavra": "tava",
+    "prob": 0.78
+   },
+   {
+    "inicio": 1.04,
+    "fim": 1.5,
+    "palavra": "rolando",
+    "prob": 0.96
+   },
+   {
+    "inicio": 1.5,
+    "fim": 1.66,
+    "palavra": "o",
+    "prob": 0.69
+   },
+   {
+    "inicio": 1.66,
+    "fim": 2.06,
+    "palavra": "Pinterest",
+    "prob": 0.99
+   },
+   {
+    "inicio": 2.06,
+    "fim": 2.52,
+    "palavra": "procurando",
+    "prob": 0.98
+   },
+   {
+    "inicio": 2.52,
+    "fim": 3.02,
+    "palavra": "inspiração",
+    "prob": 0.92
+   },
+   {
+    "inicio": 3.02,
+    "fim": 3.12,
+    "palavra": "de",
+    "prob": 1.0
+   },
+   {
+    "inicio": 3.12,
+    "fim": 3.62,
+    "palavra": "embalagem",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 3.62,
+  "fim": 6.18,
+  "texto": "Aí do nada aparece a latinha da Nivia",
+  "palavras": [
+   {
+    "inicio": 3.62,
+    "fim": 3.94,
+    "palavra": "Aí",
+    "prob": 0.13
+   },
+   {
+    "inicio": 3.94,
+    "fim": 4.16,
+    "palavra": "do",
+    "prob": 0.88
+   },
+   {
+    "inicio": 4.16,
+    "fim": 4.56,
+    "palavra": "nada",
+    "prob": 1.0
+   },
+   {
+    "inicio": 4.56,
+    "fim": 5.02,
+    "palavra": "aparece",
+    "prob": 0.74
+   },
+   {
+    "inicio": 5.02,
+    "fim": 5.28,
+    "palavra": "a",
+    "prob": 0.98
+   },
+   {
+    "inicio": 5.28,
+    "fim": 5.56,
+    "palavra": "latinha",
+    "prob": 0.99
+   },
+   {
+    "inicio": 5.56,
+    "fim": 5.72,
+    "palavra": "da",
+    "prob": 0.98
+   },
+   {
+    "inicio": 5.72,
+    "fim": 6.18,
+    "palavra": "Nivia",
+    "prob": 0.68
+   }
+  ]
+ },
+ {
+  "inicio": 6.18,
+  "fim": 8.74,
+  "texto": "E me vem uma ideia, e se a Nivia fosse coreana?",
+  "palavras": [
+   {
+    "inicio": 6.18,
+    "fim": 6.4,
+    "palavra": "E",
+    "prob": 0.6
+   },
+   {
+    "inicio": 6.4,
+    "fim": 6.52,
+    "palavra": "me",
+    "prob": 0.98
+   },
+   {
+    "inicio": 6.52,
+    "fim": 6.62,
+    "palavra": "vem",
+    "prob": 0.73
+   },
+   {
+    "inicio": 6.62,
+    "fim": 6.78,
+    "palavra": "uma",
+    "prob": 0.99
+   },
+   {
+    "inicio": 6.78,
+    "fim": 7.1,
+    "palavra": "ideia,",
+    "prob": 0.97
+   },
+   {
+    "inicio": 7.22,
+    "fim": 7.36,
+    "palavra": "e",
+    "prob": 0.88
+   },
+   {
+    "inicio": 7.36,
+    "fim": 7.46,
+    "palavra": "se",
+    "prob": 1.0
+   },
+   {
+    "inicio": 7.46,
+    "fim": 7.56,
+    "palavra": "a",
+    "prob": 0.98
+   },
+   {
+    "inicio": 7.56,
+    "fim": 7.88,
+    "palavra": "Nivia",
+    "prob": 0.97
+   },
+   {
+    "inicio": 7.88,
+    "fim": 8.18,
+    "palavra": "fosse",
+    "prob": 1.0
+   },
+   {
+    "inicio": 8.18,
+    "fim": 8.74,
+    "palavra": "coreana?",
+    "prob": 0.89
+   }
+  ]
+ },
+ {
+  "inicio": 9.12,
+  "fim": 10.76,
+  "texto": "Tipo, olha essa latinha",
+  "palavras": [
+   {
+    "inicio": 9.12,
+    "fim": 9.56,
+    "palavra": "Tipo,",
+    "prob": 0.97
+   },
+   {
+    "inicio": 9.72,
+    "fim": 9.9,
+    "palavra": "olha",
+    "prob": 0.94
+   },
+   {
+    "inicio": 9.9,
+    "fim": 10.24,
+    "palavra": "essa",
+    "prob": 0.99
+   },
+   {
+    "inicio": 10.24,
+    "fim": 10.76,
+    "palavra": "latinha",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 10.76,
+  "fim": 12.64,
+  "texto": "Todo mundo tem uma dessas em casa, né?",
+  "palavras": [
+   {
+    "inicio": 10.76,
+    "fim": 11.14,
+    "palavra": "Todo",
+    "prob": 0.67
+   },
+   {
+    "inicio": 11.14,
+    "fim": 11.44,
+    "palavra": "mundo",
+    "prob": 1.0
+   },
+   {
+    "inicio": 11.44,
+    "fim": 11.64,
+    "palavra": "tem",
+    "prob": 1.0
+   },
+   {
+    "inicio": 11.64,
+    "fim": 11.76,
+    "palavra": "uma",
+    "prob": 0.98
+   },
+   {
+    "inicio": 11.76,
+    "fim": 11.96,
+    "palavra": "dessas",
+    "prob": 0.98
+   },
+   {
+    "inicio": 11.96,
+    "fim": 12.16,
+    "palavra": "em",
+    "prob": 1.0
+   },
+   {
+    "inicio": 12.16,
+    "fim": 12.42,
+    "palavra": "casa,",
+    "prob": 1.0
+   },
+   {
+    "inicio": 12.44,
+    "fim": 12.64,
+    "palavra": "né?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 12.78,
+  "fim": 15.78,
+  "texto": "Só que, olha só, ela existe há mais de 100 anos",
+  "palavras": [
+   {
+    "inicio": 12.78,
+    "fim": 12.88,
+    "palavra": "Só",
+    "prob": 0.96
+   },
+   {
+    "inicio": 12.88,
+    "fim": 13.02,
+    "palavra": "que,",
+    "prob": 1.0
+   },
+   {
+    "inicio": 13.12,
+    "fim": 13.32,
+    "palavra": "olha",
+    "prob": 0.98
+   },
+   {
+    "inicio": 13.32,
+    "fim": 13.66,
+    "palavra": "só,",
+    "prob": 1.0
+   },
+   {
+    "inicio": 13.8,
+    "fim": 13.92,
+    "palavra": "ela",
+    "prob": 0.99
+   },
+   {
+    "inicio": 13.92,
+    "fim": 14.34,
+    "palavra": "existe",
+    "prob": 1.0
+   },
+   {
+    "inicio": 14.34,
+    "fim": 14.6,
+    "palavra": "há",
+    "prob": 0.82
+   },
+   {
+    "inicio": 14.6,
+    "fim": 14.82,
+    "palavra": "mais",
+    "prob": 0.99
+   },
+   {
+    "inicio": 14.82,
+    "fim": 14.98,
+    "palavra": "de",
+    "prob": 1.0
+   },
+   {
+    "inicio": 14.98,
+    "fim": 15.36,
+    "palavra": "100",
+    "prob": 0.81
+   },
+   {
+    "inicio": 15.36,
+    "fim": 15.78,
+    "palavra": "anos",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 15.78,
+  "fim": 18.34,
+  "texto": "E antes ela era amarela, com florzinha",
+  "palavras": [
+   {
+    "inicio": 15.78,
+    "fim": 16.08,
+    "palavra": "E",
+    "prob": 0.81
+   },
+   {
+    "inicio": 16.08,
+    "fim": 16.4,
+    "palavra": "antes",
+    "prob": 1.0
+   },
+   {
+    "inicio": 16.4,
+    "fim": 16.7,
+    "palavra": "ela",
+    "prob": 0.53
+   },
+   {
+    "inicio": 16.7,
+    "fim": 16.84,
+    "palavra": "era",
+    "prob": 0.99
+   },
+   {
+    "inicio": 16.84,
+    "fim": 17.38,
+    "palavra": "amarela,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 17.46,
+    "fim": 17.7,
+    "palavra": "com",
+    "prob": 1.0
+   },
+   {
+    "inicio": 17.7,
+    "fim": 18.34,
+    "palavra": "florzinha",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "inicio": 18.34,
+  "fim": 20.46,
+  "texto": "Eu fiquei em choque, sério",
+  "palavras": [
+   {
+    "inicio": 18.34,
+    "fim": 18.96,
+    "palavra": "Eu",
+    "prob": 0.56
+   },
+   {
+    "inicio": 18.96,
+    "fim": 19.14,
+    "palavra": "fiquei",
+    "prob": 0.98
+   },
+   {
+    "inicio": 19.14,
+    "fim": 19.4,
+    "palavra": "em",
+    "prob": 0.81
+   },
+   {
+    "inicio": 19.4,
+    "fim": 19.94,
+    "palavra": "choque,",
+    "prob": 0.92
+   },
+   {
+    "inicio": 20.02,
+    "fim": 20.46,
+    "palavra": "sério",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 20.46,
+  "fim": 24.22,
+  "texto": "E eu sou meio apaixonada pela estética dos skincare coreanos, sabe?",
+  "palavras": [
+   {
+    "inicio": 20.46,
+    "fim": 21.02,
+    "palavra": "E",
+    "prob": 0.27
+   },
+   {
+    "inicio": 21.02,
+    "fim": 21.12,
+    "palavra": "eu",
+    "prob": 0.98
+   },
+   {
+    "inicio": 21.12,
+    "fim": 21.28,
+    "palavra": "sou",
+    "prob": 1.0
+   },
+   {
+    "inicio": 21.28,
+    "fim": 21.42,
+    "palavra": "meio",
+    "prob": 0.99
+   },
+   {
+    "inicio": 21.42,
+    "fim": 22.1,
+    "palavra": "apaixonada",
+    "prob": 1.0
+   },
+   {
+    "inicio": 22.1,
+    "fim": 22.34,
+    "palavra": "pela",
+    "prob": 0.99
+   },
+   {
+    "inicio": 22.34,
+    "fim": 22.76,
+    "palavra": "estética",
+    "prob": 0.99
+   },
+   {
+    "inicio": 22.76,
+    "fim": 22.94,
+    "palavra": "dos",
+    "prob": 0.98
+   },
+   {
+    "inicio": 22.94,
+    "fim": 23.26,
+    "palavra": "skincare",
+    "prob": 0.58
+   },
+   {
+    "inicio": 23.26,
+    "fim": 23.96,
+    "palavra": "coreanos,",
+    "prob": 0.76
+   },
+   {
+    "inicio": 23.96,
+    "fim": 24.22,
+    "palavra": "sabe?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 24.36,
+  "fim": 27.4,
+  "texto": "É tudo mais clarinho, mais suave, umas embalagens diferentes",
+  "palavras": [
+   {
+    "inicio": 24.36,
+    "fim": 24.42,
+    "palavra": "É",
+    "prob": 0.98
+   },
+   {
+    "inicio": 24.42,
+    "fim": 24.54,
+    "palavra": "tudo",
+    "prob": 0.99
+   },
+   {
+    "inicio": 24.54,
+    "fim": 24.74,
+    "palavra": "mais",
+    "prob": 1.0
+   },
+   {
+    "inicio": 24.74,
+    "fim": 25.4,
+    "palavra": "clarinho,",
+    "prob": 0.95
+   },
+   {
+    "inicio": 25.5,
+    "fim": 25.62,
+    "palavra": "mais",
+    "prob": 0.99
+   },
+   {
+    "inicio": 25.62,
+    "fim": 26.26,
+    "palavra": "suave,",
+    "prob": 1.0
+   },
+   {
+    "inicio": 26.36,
+    "fim": 26.56,
+    "palavra": "umas",
+    "prob": 0.98
+   },
+   {
+    "inicio": 26.56,
+    "fim": 27.02,
+    "palavra": "embalagens",
+    "prob": 1.0
+   },
+   {
+    "inicio": 27.02,
+    "fim": 27.4,
+    "palavra": "diferentes",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "inicio": 27.4,
+  "fim": 29.44,
+  "texto": "Aí eu abri o Illustrator e pensei",
+  "palavras": [
+   {
+    "inicio": 27.4,
+    "fim": 27.78,
+    "palavra": "Aí",
+    "prob": 0.86
+   },
+   {
+    "inicio": 27.78,
+    "fim": 27.92,
+    "palavra": "eu",
+    "prob": 0.95
+   },
+   {
+    "inicio": 27.92,
+    "fim": 28.14,
+    "palavra": "abri",
+    "prob": 0.99
+   },
+   {
+    "inicio": 28.14,
+    "fim": 28.2,
+    "palavra": "o",
+    "prob": 0.98
+   },
+   {
+    "inicio": 28.2,
+    "fim": 28.76,
+    "palavra": "Illustrator",
+    "prob": 0.74
+   },
+   {
+    "inicio": 28.76,
+    "fim": 28.94,
+    "palavra": "e",
+    "prob": 0.95
+   },
+   {
+    "inicio": 28.94,
+    "fim": 29.44,
+    "palavra": "pensei",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 29.44,
+  "fim": 30.08,
+  "texto": "Tá, bora",
+  "palavras": [
+   {
+    "inicio": 29.44,
+    "fim": 29.7,
+    "palavra": "Tá,",
+    "prob": 0.53
+   },
+   {
+    "inicio": 29.84,
+    "fim": 30.08,
+    "palavra": "bora",
+    "prob": 0.89
+   }
+  ]
+ },
+ {
+  "inicio": 30.08,
+  "fim": 32.24,
+  "texto": "O azul eu nem tive coragem de tirar, né?",
+  "palavras": [
+   {
+    "inicio": 30.08,
+    "fim": 30.32,
+    "palavra": "O",
+    "prob": 0.04
+   },
+   {
+    "inicio": 30.32,
+    "fim": 30.64,
+    "palavra": "azul",
+    "prob": 0.98
+   },
+   {
+    "inicio": 30.64,
+    "fim": 30.8,
+    "palavra": "eu",
+    "prob": 0.88
+   },
+   {
+    "inicio": 30.8,
+    "fim": 31.0,
+    "palavra": "nem",
+    "prob": 0.98
+   },
+   {
+    "inicio": 31.0,
+    "fim": 31.28,
+    "palavra": "tive",
+    "prob": 1.0
+   },
+   {
+    "inicio": 31.28,
+    "fim": 31.64,
+    "palavra": "coragem",
+    "prob": 0.99
+   },
+   {
+    "inicio": 31.64,
+    "fim": 31.78,
+    "palavra": "de",
+    "prob": 1.0
+   },
+   {
+    "inicio": 31.78,
+    "fim": 32.06,
+    "palavra": "tirar,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 32.16,
+    "fim": 32.24,
+    "palavra": "né?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 32.34,
+  "fim": 33.74,
+  "texto": "Nivia sem azul é crime",
+  "palavras": [
+   {
+    "inicio": 32.34,
+    "fim": 32.7,
+    "palavra": "Nivia",
+    "prob": 0.48
+   },
+   {
+    "inicio": 32.7,
+    "fim": 32.92,
+    "palavra": "sem",
+    "prob": 0.95
+   },
+   {
+    "inicio": 32.92,
+    "fim": 33.26,
+    "palavra": "azul",
+    "prob": 0.94
+   },
+   {
+    "inicio": 33.26,
+    "fim": 33.42,
+    "palavra": "é",
+    "prob": 0.96
+   },
+   {
+    "inicio": 33.42,
+    "fim": 33.74,
+    "palavra": "crime",
+    "prob": 0.91
+   }
+  ]
+ },
+ {
+  "inicio": 33.74,
+  "fim": 36.24,
+  "texto": "Só deixei ele mais clarinho, mais suave",
+  "palavras": [
+   {
+    "inicio": 33.74,
+    "fim": 34.36,
+    "palavra": "Só",
+    "prob": 0.64
+   },
+   {
+    "inicio": 34.36,
+    "fim": 34.68,
+    "palavra": "deixei",
+    "prob": 1.0
+   },
+   {
+    "inicio": 34.68,
+    "fim": 34.8,
+    "palavra": "ele",
+    "prob": 0.98
+   },
+   {
+    "inicio": 34.8,
+    "fim": 34.96,
+    "palavra": "mais",
+    "prob": 1.0
+   },
+   {
+    "inicio": 34.96,
+    "fim": 35.52,
+    "palavra": "clarinho,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 35.62,
+    "fim": 35.76,
+    "palavra": "mais",
+    "prob": 0.99
+   },
+   {
+    "inicio": 35.76,
+    "fim": 36.24,
+    "palavra": "suave",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 36.24,
+  "fim": 40.56,
+  "texto": "A letra eu deixei bem fininha, com umas linhas retas e umas curvas no meio",
+  "palavras": [
+   {
+    "inicio": 36.24,
+    "fim": 36.5,
+    "palavra": "A",
+    "prob": 0.89
+   },
+   {
+    "inicio": 36.5,
+    "fim": 36.9,
+    "palavra": "letra",
+    "prob": 0.99
+   },
+   {
+    "inicio": 36.9,
+    "fim": 37.06,
+    "palavra": "eu",
+    "prob": 0.91
+   },
+   {
+    "inicio": 37.06,
+    "fim": 37.36,
+    "palavra": "deixei",
+    "prob": 1.0
+   },
+   {
+    "inicio": 37.36,
+    "fim": 37.64,
+    "palavra": "bem",
+    "prob": 1.0
+   },
+   {
+    "inicio": 37.64,
+    "fim": 38.18,
+    "palavra": "fininha,",
+    "prob": 1.0
+   },
+   {
+    "inicio": 38.18,
+    "fim": 38.42,
+    "palavra": "com",
+    "prob": 0.98
+   },
+   {
+    "inicio": 38.42,
+    "fim": 38.64,
+    "palavra": "umas",
+    "prob": 0.95
+   },
+   {
+    "inicio": 38.64,
+    "fim": 38.84,
+    "palavra": "linhas",
+    "prob": 0.99
+   },
+   {
+    "inicio": 38.84,
+    "fim": 39.42,
+    "palavra": "retas",
+    "prob": 0.98
+   },
+   {
+    "inicio": 39.42,
+    "fim": 39.58,
+    "palavra": "e",
+    "prob": 0.84
+   },
+   {
+    "inicio": 39.58,
+    "fim": 39.74,
+    "palavra": "umas",
+    "prob": 0.99
+   },
+   {
+    "inicio": 39.74,
+    "fim": 40.12,
+    "palavra": "curvas",
+    "prob": 0.99
+   },
+   {
+    "inicio": 40.12,
+    "fim": 40.28,
+    "palavra": "no",
+    "prob": 0.99
+   },
+   {
+    "inicio": 40.28,
+    "fim": 40.56,
+    "palavra": "meio",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 40.56,
+  "fim": 43.18,
+  "texto": "Porque a linha reta passa uma coisa mais moderna, sabe?",
+  "palavras": [
+   {
+    "inicio": 40.56,
+    "fim": 40.94,
+    "palavra": "Porque",
+    "prob": 0.8
+   },
+   {
+    "inicio": 40.94,
+    "fim": 41.02,
+    "palavra": "a",
+    "prob": 0.89
+   },
+   {
+    "inicio": 41.02,
+    "fim": 41.12,
+    "palavra": "linha",
+    "prob": 1.0
+   },
+   {
+    "inicio": 41.12,
+    "fim": 41.54,
+    "palavra": "reta",
+    "prob": 0.98
+   },
+   {
+    "inicio": 41.54,
+    "fim": 41.78,
+    "palavra": "passa",
+    "prob": 0.91
+   },
+   {
+    "inicio": 41.78,
+    "fim": 41.96,
+    "palavra": "uma",
+    "prob": 0.97
+   },
+   {
+    "inicio": 41.96,
+    "fim": 42.14,
+    "palavra": "coisa",
+    "prob": 1.0
+   },
+   {
+    "inicio": 42.14,
+    "fim": 42.36,
+    "palavra": "mais",
+    "prob": 1.0
+   },
+   {
+    "inicio": 42.36,
+    "fim": 42.92,
+    "palavra": "moderna,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 42.94,
+    "fim": 43.18,
+    "palavra": "sabe?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 43.46,
+  "fim": 45.62,
+  "texto": "E essas curvinhas deixam tudo mais delicado",
+  "palavras": [
+   {
+    "inicio": 43.46,
+    "fim": 43.54,
+    "palavra": "E",
+    "prob": 0.98
+   },
+   {
+    "inicio": 43.54,
+    "fim": 43.66,
+    "palavra": "essas",
+    "prob": 0.99
+   },
+   {
+    "inicio": 43.66,
+    "fim": 44.22,
+    "palavra": "curvinhas",
+    "prob": 0.94
+   },
+   {
+    "inicio": 44.22,
+    "fim": 44.58,
+    "palavra": "deixam",
+    "prob": 0.98
+   },
+   {
+    "inicio": 44.58,
+    "fim": 44.78,
+    "palavra": "tudo",
+    "prob": 1.0
+   },
+   {
+    "inicio": 44.78,
+    "fim": 45.02,
+    "palavra": "mais",
+    "prob": 0.95
+   },
+   {
+    "inicio": 45.02,
+    "fim": 45.62,
+    "palavra": "delicado",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 45.62,
+  "fim": 48.38,
+  "texto": "No símbolo eu peguei as curvas da própria letra",
+  "palavras": [
+   {
+    "inicio": 45.62,
+    "fim": 45.9,
+    "palavra": "No",
+    "prob": 0.95
+   },
+   {
+    "inicio": 45.9,
+    "fim": 46.44,
+    "palavra": "símbolo",
+    "prob": 0.99
+   },
+   {
+    "inicio": 46.44,
+    "fim": 46.56,
+    "palavra": "eu",
+    "prob": 0.53
+   },
+   {
+    "inicio": 46.56,
+    "fim": 46.84,
+    "palavra": "peguei",
+    "prob": 1.0
+   },
+   {
+    "inicio": 46.84,
+    "fim": 46.98,
+    "palavra": "as",
+    "prob": 0.99
+   },
+   {
+    "inicio": 46.98,
+    "fim": 47.34,
+    "palavra": "curvas",
+    "prob": 1.0
+   },
+   {
+    "inicio": 47.34,
+    "fim": 47.5,
+    "palavra": "da",
+    "prob": 0.99
+   },
+   {
+    "inicio": 47.5,
+    "fim": 47.86,
+    "palavra": "própria",
+    "prob": 1.0
+   },
+   {
+    "inicio": 47.86,
+    "fim": 48.38,
+    "palavra": "letra",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 48.38,
+  "fim": 49.64,
+  "texto": "E montei uma gotinha",
+  "palavras": [
+   {
+    "inicio": 48.38,
+    "fim": 48.72,
+    "palavra": "E",
+    "prob": 0.51
+   },
+   {
+    "inicio": 48.72,
+    "fim": 49.0,
+    "palavra": "montei",
+    "prob": 0.79
+   },
+   {
+    "inicio": 49.0,
+    "fim": 49.16,
+    "palavra": "uma",
+    "prob": 0.99
+   },
+   {
+    "inicio": 49.16,
+    "fim": 49.64,
+    "palavra": "gotinha",
+    "prob": 0.98
+   }
+  ]
+ },
+ {
+  "inicio": 49.64,
+  "fim": 51.48,
+  "texto": "Ela é meio abstrata de propósito",
+  "palavras": [
+   {
+    "inicio": 49.64,
+    "fim": 49.96,
+    "palavra": "Ela",
+    "prob": 0.77
+   },
+   {
+    "inicio": 49.96,
+    "fim": 50.06,
+    "palavra": "é",
+    "prob": 0.99
+   },
+   {
+    "inicio": 50.06,
+    "fim": 50.14,
+    "palavra": "meio",
+    "prob": 0.99
+   },
+   {
+    "inicio": 50.14,
+    "fim": 50.68,
+    "palavra": "abstrata",
+    "prob": 0.89
+   },
+   {
+    "inicio": 50.68,
+    "fim": 50.84,
+    "palavra": "de",
+    "prob": 0.95
+   },
+   {
+    "inicio": 50.84,
+    "fim": 51.48,
+    "palavra": "propósito",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 51.48,
+  "fim": 53.28,
+  "texto": "Parece até uma letrinha coreana, né?",
+  "palavras": [
+   {
+    "inicio": 51.48,
+    "fim": 51.82,
+    "palavra": "Parece",
+    "prob": 0.96
+   },
+   {
+    "inicio": 51.82,
+    "fim": 52.1,
+    "palavra": "até",
+    "prob": 0.99
+   },
+   {
+    "inicio": 52.1,
+    "fim": 52.24,
+    "palavra": "uma",
+    "prob": 0.98
+   },
+   {
+    "inicio": 52.24,
+    "fim": 52.54,
+    "palavra": "letrinha",
+    "prob": 0.89
+   },
+   {
+    "inicio": 52.54,
+    "fim": 53.06,
+    "palavra": "coreana,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 53.06,
+    "fim": 53.28,
+    "palavra": "né?",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 53.42,
+  "fim": 56.62,
+  "texto": "E é uma gota, porque no skincare coreano a textura é tudo",
+  "palavras": [
+   {
+    "inicio": 53.42,
+    "fim": 53.52,
+    "palavra": "E",
+    "prob": 0.97
+   },
+   {
+    "inicio": 53.52,
+    "fim": 53.54,
+    "palavra": "é",
+    "prob": 0.94
+   },
+   {
+    "inicio": 53.54,
+    "fim": 53.68,
+    "palavra": "uma",
+    "prob": 1.0
+   },
+   {
+    "inicio": 53.68,
+    "fim": 54.14,
+    "palavra": "gota,",
+    "prob": 0.99
+   },
+   {
+    "inicio": 54.16,
+    "fim": 54.36,
+    "palavra": "porque",
+    "prob": 0.97
+   },
+   {
+    "inicio": 54.36,
+    "fim": 54.48,
+    "palavra": "no",
+    "prob": 0.98
+   },
+   {
+    "inicio": 54.48,
+    "fim": 54.74,
+    "palavra": "skincare",
+    "prob": 0.87
+   },
+   {
+    "inicio": 54.74,
+    "fim": 55.42,
+    "palavra": "coreano",
+    "prob": 0.99
+   },
+   {
+    "inicio": 55.42,
+    "fim": 55.58,
+    "palavra": "a",
+    "prob": 0.4
+   },
+   {
+    "inicio": 55.58,
+    "fim": 56.0,
+    "palavra": "textura",
+    "prob": 0.99
+   },
+   {
+    "inicio": 56.0,
+    "fim": 56.24,
+    "palavra": "é",
+    "prob": 0.99
+   },
+   {
+    "inicio": 56.24,
+    "fim": 56.62,
+    "palavra": "tudo",
+    "prob": 0.93
+   }
+  ]
+ },
+ {
+  "inicio": 56.62,
+  "fim": 57.8,
+  "texto": "Faz total sentido",
+  "palavras": [
+   {
+    "inicio": 56.62,
+    "fim": 56.9,
+    "palavra": "Faz",
+    "prob": 0.77
+   },
+   {
+    "inicio": 56.9,
+    "fim": 57.28,
+    "palavra": "total",
+    "prob": 0.96
+   },
+   {
+    "inicio": 57.28,
+    "fim": 57.8,
+    "palavra": "sentido",
+    "prob": 0.99
+   }
+  ]
+ },
+ {
+  "inicio": 57.8,
+  "fim": 59.72,
+  "texto": "Mesma marca outro universo, né?",
+  "palavras": [
+   {
+    "inicio": 57.8,
+    "fim": 58.32,
+    "palavra": "Mesma",
+    "prob": 0.69
+   },
+   {
+    "inicio": 58.32,
+    "fim": 58.66,
+    "palavra": "marca",
+    "prob": 0.99
+   },
+   {
+    "inicio": 58.66,
+    "fim": 59.04,
+    "palavra": "outro",
+    "prob": 0.28
+   },
+   {
+    "inicio": 59.04,
+    "fim": 59.5,
+    "palavra": "universo,",
+    "prob": 0.97
+   },
+   {
+    "inicio": 59.62,
+    "fim": 59.72,
+    "palavra": "né?",
+    "prob": 0.94
+   }
+  ]
+ },
+ {
+  "inicio": 59.88,
+  "fim": 61.16,
+  "texto": "É isso que a identidade faz",
+  "palavras": [
+   {
+    "inicio": 59.88,
+    "fim": 60.0,
+    "palavra": "É",
+    "prob": 0.97
+   },
+   {
+    "inicio": 60.0,
+    "fim": 60.22,
+    "palavra": "isso",
+    "prob": 0.99
+   },
+   {
+    "inicio": 60.22,
+    "fim": 60.36,
+    "palavra": "que",
+    "prob": 0.96
+   },
+   {
+    "inicio": 60.36,
+    "fim": 60.42,
+    "palavra": "a",
+    "prob": 0.99
+   },
+   {
+    "inicio": 60.42,
+    "fim": 60.86,
+    "palavra": "identidade",
+    "prob": 0.93
+   },
+   {
+    "inicio": 60.86,
+    "fim": 61.16,
+    "palavra": "faz",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 61.16,
+  "fim": 64.42,
+  "texto": "Ela muda totalmente o jeito que a marca conversa com as pessoas",
+  "palavras": [
+   {
+    "inicio": 61.16,
+    "fim": 61.46,
+    "palavra": "Ela",
+    "prob": 0.05
+   },
+   {
+    "inicio": 61.46,
+    "fim": 61.82,
+    "palavra": "muda",
+    "prob": 1.0
+   },
+   {
+    "inicio": 61.82,
+    "fim": 62.36,
+    "palavra": "totalmente",
+    "prob": 1.0
+   },
+   {
+    "inicio": 62.36,
+    "fim": 62.62,
+    "palavra": "o",
+    "prob": 0.99
+   },
+   {
+    "inicio": 62.62,
+    "fim": 62.78,
+    "palavra": "jeito",
+    "prob": 1.0
+   },
+   {
+    "inicio": 62.78,
+    "fim": 63.0,
+    "palavra": "que",
+    "prob": 0.99
+   },
+   {
+    "inicio": 63.0,
+    "fim": 63.08,
+    "palavra": "a",
+    "prob": 0.99
+   },
+   {
+    "inicio": 63.08,
+    "fim": 63.24,
+    "palavra": "marca",
+    "prob": 1.0
+   },
+   {
+    "inicio": 63.24,
+    "fim": 63.88,
+    "palavra": "conversa",
+    "prob": 1.0
+   },
+   {
+    "inicio": 63.88,
+    "fim": 63.96,
+    "palavra": "com",
+    "prob": 1.0
+   },
+   {
+    "inicio": 63.96,
+    "fim": 64.02,
+    "palavra": "as",
+    "prob": 1.0
+   },
+   {
+    "inicio": 64.02,
+    "fim": 64.42,
+    "palavra": "pessoas",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 64.42,
+  "fim": 66.72,
+  "texto": "Me conta aqui nos comentários se você compraria",
+  "palavras": [
+   {
+    "inicio": 64.42,
+    "fim": 64.7,
+    "palavra": "Me",
+    "prob": 0.88
+   },
+   {
+    "inicio": 64.7,
+    "fim": 64.9,
+    "palavra": "conta",
+    "prob": 1.0
+   },
+   {
+    "inicio": 64.9,
+    "fim": 65.06,
+    "palavra": "aqui",
+    "prob": 0.98
+   },
+   {
+    "inicio": 65.06,
+    "fim": 65.14,
+    "palavra": "nos",
+    "prob": 0.99
+   },
+   {
+    "inicio": 65.14,
+    "fim": 65.68,
+    "palavra": "comentários",
+    "prob": 1.0
+   },
+   {
+    "inicio": 65.68,
+    "fim": 65.86,
+    "palavra": "se",
+    "prob": 0.97
+   },
+   {
+    "inicio": 65.86,
+    "fim": 66.06,
+    "palavra": "você",
+    "prob": 1.0
+   },
+   {
+    "inicio": 66.06,
+    "fim": 66.72,
+    "palavra": "compraria",
+    "prob": 0.97
+   }
+  ]
+ },
+ {
+  "inicio": 66.72,
+  "fim": 68.28,
+  "texto": "E qual marca eu faço agora?",
+  "palavras": [
+   {
+    "inicio": 66.72,
+    "fim": 66.98,
+    "palavra": "E",
+    "prob": 0.78
+   },
+   {
+    "inicio": 66.98,
+    "fim": 67.2,
+    "palavra": "qual",
+    "prob": 0.99
+   },
+   {
+    "inicio": 67.2,
+    "fim": 67.58,
+    "palavra": "marca",
+    "prob": 0.99
+   },
+   {
+    "inicio": 67.58,
+    "fim": 67.7,
+    "palavra": "eu",
+    "prob": 0.99
+   },
+   {
+    "inicio": 67.7,
+    "fim": 67.88,
+    "palavra": "faço",
+    "prob": 1.0
+   },
+   {
+    "inicio": 67.88,
+    "fim": 68.28,
+    "palavra": "agora?",
+    "prob": 1.0
+   }
+  ]
+ },
+ {
+  "inicio": 68.44,
+  "fim": 69.82,
+  "texto": "E agora fica com o resultado",
+  "palavras": [
+   {
+    "inicio": 68.44,
+    "fim": 68.48,
+    "palavra": "E",
+    "prob": 0.98
+   },
+   {
+    "inicio": 68.48,
+    "fim": 68.86,
+    "palavra": "agora",
+    "prob": 0.99
+   },
+   {
+    "inicio": 68.86,
+    "fim": 69.28,
+    "palavra": "fica",
+    "prob": 0.57
+   },
+   {
+    "inicio": 69.28,
+    "fim": 69.54,
+    "palavra": "com",
+    "prob": 1.0
+   },
+   {
+    "inicio": 69.54,
+    "fim": 69.58,
+    "palavra": "o",
+    "prob": 0.92
+   },
+   {
+    "inicio": 69.58,
+    "fim": 69.82,
+    "palavra": "resultado",
+    "prob": 1.0
+   }
+  ]
+ }
+]
