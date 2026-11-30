@@ -29,23 +29,22 @@ type Folha = {
   id: string; x: number; y: number; w: number; h: number; rot: number; cor: string;
   de: [number, number]; // de onde entra (deslocamento em px)
   t: number; // quando começa a entrar (s)
-  tex: [number, number]; // deslocamento da textura, para cada papel ter a sua fibra
-};
+ };
 
 // ordem = empilhamento (as de baixo primeiro)
 const FOLHAS: Folha[] = [
-  { id: "f1", x: -50, y: -40, w: 660, h: 430, rot: -0.6, cor: "#F3EFE9", de: [-720, -120], t: 0.2, tex: [0, 0] },
-  { id: "f2", x: 585, y: -45, w: 560, h: 410, rot: 0.5, cor: "#F7F4EF", de: [640, -160], t: 0.65, tex: [-300, -90] },
-  { id: "f3", x: -70, y: 330, w: 540, h: 540, rot: 0.5, cor: "#F6F3EE", de: [-700, 60], t: 1.1, tex: [-120, -500] },
-  { id: "f4", x: 560, y: 600, w: 580, h: 500, rot: -0.5, cor: "#F2EEE7", de: [700, 80], t: 1.55, tex: [-560, -260] },
-  { id: "f5", x: -40, y: 820, w: 640, h: 580, rot: 0.3, cor: "#F4F1EB", de: [-260, 700], t: 2.0, tex: [-40, -820] },
-  { id: "f6", x: 430, y: 1060, w: 700, h: 340, rot: -0.4, cor: "#F7F5F0", de: [420, 480], t: 2.45, tex: [-420, -1060] },
-  { id: "tulipa", x: 138, y: 96, w: 330, h: 372, rot: -0.9, cor: "#F8F6F2", de: [-560, -330], t: 3.1, tex: [-640, -30] },
-  { id: "lirio", x: 628, y: 190, w: 410, h: 545, rot: 0.8, cor: "#F6F3EE", de: [640, -200], t: 3.75, tex: [-200, -700] },
-  { id: "folha", x: 34, y: 905, w: 540, h: 345, rot: 0.6, cor: "#F7F4EF", de: [-700, 300], t: 4.4, tex: [-500, -940] },
-  { id: "amarela", x: 566, y: 985, w: 350, h: 345, rot: -0.7, cor: "#F5F2EE", de: [300, 520], t: 5.05, tex: [-760, -420] },
-  { id: "data", x: 860, y: 520, w: 270, h: 530, rot: -0.5, cor: "#F9F7F3", de: [420, 120], t: 5.7, tex: [-90, -200] },
-  { id: "texto", x: 146, y: 388, w: 536, h: 540, rot: 0.35, cor: "#F8F6F1", de: [-260, 1050], t: 6.4, tex: [-330, -380] },
+  { id: "f1", x: -50, y: -40, w: 660, h: 430, rot: -0.6, cor: "#F3EFE9", de: [-720, -120], t: 0.2 },
+  { id: "f2", x: 585, y: -45, w: 560, h: 410, rot: 0.5, cor: "#F7F4EF", de: [640, -160], t: 0.65 },
+  { id: "f3", x: -70, y: 330, w: 540, h: 540, rot: 0.5, cor: "#F6F3EE", de: [-700, 60], t: 1.1 },
+  { id: "f4", x: 560, y: 600, w: 580, h: 500, rot: -0.5, cor: "#F2EEE7", de: [700, 80], t: 1.55 },
+  { id: "f5", x: -40, y: 820, w: 640, h: 580, rot: 0.3, cor: "#F4F1EB", de: [-260, 700], t: 2.0 },
+  { id: "f6", x: 430, y: 1060, w: 700, h: 340, rot: -0.4, cor: "#F7F5F0", de: [420, 480], t: 2.45 },
+  { id: "tulipa", x: 138, y: 96, w: 330, h: 372, rot: -0.9, cor: "#F8F6F2", de: [-560, -330], t: 3.1 },
+  { id: "lirio", x: 628, y: 190, w: 410, h: 545, rot: 0.8, cor: "#F6F3EE", de: [640, -200], t: 3.75 },
+  { id: "folha", x: 34, y: 905, w: 540, h: 345, rot: 0.6, cor: "#F7F4EF", de: [-700, 300], t: 4.4 },
+  { id: "amarela", x: 566, y: 985, w: 350, h: 345, rot: -0.7, cor: "#F5F2EE", de: [300, 520], t: 5.05 },
+  { id: "data", x: 860, y: 520, w: 270, h: 530, rot: -0.5, cor: "#F9F7F3", de: [420, 120], t: 5.7 },
+  { id: "texto", x: 146, y: 388, w: 536, h: 540, rot: 0.35, cor: "#F8F6F1", de: [-260, 1050], t: 6.4 },
 ];
 
 // progresso da entrada: desliza rápido no começo e demora para assentar
@@ -70,9 +69,6 @@ const FolhaView: React.FC<{ fo: Folha; children?: React.ReactNode }> = ({ fo, ch
         boxShadow: `${1 + ar * 6}px ${1.5 + ar * 8}px ${2 + ar * 10}px rgba(70,52,40,${0.17 - ar * 0.06}), ${3 + ar * 14}px ${5 + ar * 18}px ${14 + ar * 30}px rgba(70,52,40,${0.13 - ar * 0.04})`,
       }}
     >
-      {/* fibra do papel */}
-      <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${a("papel.png")})`, backgroundPosition: `${fo.tex[0]}px ${fo.tex[1]}px`, mixBlendMode: "soft-light", opacity: 1 }} />
-      <div style={{ position: "absolute", inset: 0, backgroundImage: `url(${a("papel.png")})`, backgroundPosition: `${fo.tex[1]}px ${fo.tex[0]}px`, mixBlendMode: "multiply", opacity: 0.16 }} />
       {/* borda: fio de luz em cima e à esquerda, fio de sombra embaixo e à direita */}
       <div style={{ position: "absolute", inset: 0, boxShadow: "inset 1px 1px 0 rgba(255,255,255,.75), inset -1px -1px 0 rgba(120,100,84,.10)" }} />
       {children}
@@ -153,12 +149,9 @@ export const Clarita05: React.FC = () => {
   };
   return (
     <AbsoluteFill style={{ background: FUNDO }}>
-      <AbsoluteFill style={{ backgroundImage: `url(${a("papel.png")})`, mixBlendMode: "soft-light", opacity: 1 }} />
       {FOLHAS.map((fo) => (
         <FolhaView key={fo.id} fo={fo}>{conteudo[fo.id]}</FolhaView>
       ))}
-      {/* grão por cima de tudo, para flores e tinta parecerem impressas no papel */}
-      <AbsoluteFill style={{ backgroundImage: `url(${a("papel.png")})`, backgroundPosition: "-170px -210px", mixBlendMode: "soft-light", opacity: 0.35, pointerEvents: "none" }} />
       {/* luz natural suave vinda do alto à esquerda */}
       <AbsoluteFill style={{ background: "linear-gradient(135deg, rgba(255,252,244,.20) 0%, rgba(255,252,244,0) 45%, rgba(92,70,58,.07) 100%)", pointerEvents: "none" }} />
     </AbsoluteFill>
