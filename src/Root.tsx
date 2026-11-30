@@ -9,6 +9,7 @@ import { NatalieFinalComposicao } from "./natalie/NatalieFinal";
 import { NatalieColagemComposicao } from "./natalie/NatalieColagem";
 import { Clarita03Composicao } from "./clarita/Clarita03";
 import { Clarita04Composicao } from "./clarita/Clarita04";
+import { Clarita06Composicao } from "./clarita/Clarita06";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -24,6 +25,7 @@ export const RemotionRoot: React.FC = () => {
       <NatalieColagemComposicao />
       <Clarita03Composicao />
       <Clarita04Composicao />
+      <Clarita06Composicao />
       <NatalieTexturas />
     </>
   );
